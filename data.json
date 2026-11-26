@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "items": [
+    {
+      "id": "item-1",
+      "name": "Лопатка турбины",
+      "category": "Двигатель",
+      "year": 2023,
+      "material": "Титан",
+      "inUseDays": 150
+    },
+    {
+      "id": "item-2",
+      "name": "Винт",
+      "category": "Шасси",
+      "year": 2020,
+      "material": "Сталь",
+      "inUseDays": 10
+    },
+    {
+      "id": "item-3",
+      "name": "Шестерня",
+      "category": "Двигатель",
+      "year": 2022,
+      "material": "Сталь",
+      "inUseDays": 100
+    }
+  ]
+}
